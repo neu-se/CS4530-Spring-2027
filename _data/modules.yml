@@ -1,0 +1,166 @@
+# Format of this document:
+# Each top-level key is an item that is referneced by any section schedule's "content" array
+# Each key has a "name" attribute (rendered on the calendar), a "page" attribute (which contains a link to the lesson) and an optional "type" attribute, which is a key into the _data/config.yml "types" dictionary.
+mod1:
+  name: Orientation & Requirements
+  page: /modules/1-user-stories
+mod2:
+  name: From Requirements to Tests
+  page: /modules/2-requirements-to-tests
+mod2a:
+  name: Requirements Analysis
+  page: 
+mod2b:
+  name: Test-Driven Development
+  page: 
+mod3:
+  name: Test Adequacy
+  page: /modules/3-test-adequacy
+mod4:
+  name: Design Patterns for Web Applications
+  page: /modules/4-web-apps
+mod5:
+  name: React Part 1 (Introduction)
+  page: /modules/5-react
+mod6:
+  name: React Part 2 (Hooks)
+  page: /modules/6-patterns-of-react
+mod7:
+  name: Software Processes & Agile
+  page: /modules/7-software-process
+mod8:
+  name: Concurrency Patterns
+  page: /modules/8-concurrency-patterns-in-typescript
+mod9:
+  name: Writing Maintainable Code
+  page: /modules/9-code-level-design
+mod10:
+  name: Tests with Larger Scope
+  page: /modules/10-larger-tests
+mod11:
+  name: Interaction & Application Level Patterns
+  page: /modules/11-patterns
+mod11a:
+  name: Interaction Level Patterns
+  page: /modules/11-patterns
+mod11b:
+  name: Application Level Patterns
+  page: /modules/11-patterns
+mod12:
+  name: Continuous Development
+  page: /modules/12-continuous-development
+mod13:
+  name: Security
+  page: /modules/13-security
+mod14:
+  name: Principles for Cloud Deployment
+  page: /modules/14-cloud-infrastructure
+mod15:
+  name: Ethics and Equity in SE
+  page: /modules/15-ethics
+ai:
+  name: Responsible AI  
+  page: /modules/16a-ai
+advanced:
+  name: Advanced Topics in SE
+opensource:
+  name: Open Source
+  page: /modules/16-open-source
+dependency:
+  name: Dependency Management
+  page: 
+midtermReview:
+  name: Midterm Review
+midtermExam:
+  name: Midterm Exam
+midtermRetro:
+  name: Midterm Retrospective
+WOPDiscussPlan:
+  name: Work on project (Discuss Preliminary Project Plan)
+WOP:
+  name: Work on project
+WOPMiniDemo:
+  name: Work on Project / Mini-Demo
+WOPOptional:
+  name: Work on Project (Optional)
+teamMeetings:
+  name: Team Meetings
+oteamMeetings:
+  name: Team Meetings (Optional)
+teamMeetingsPlan:
+  name: Team Meetings (Discuss project plan/revisions)
+extendedOfficeHours:
+  name: Work Session / Extended Office Hours
+present:
+  name: Presentations
+presentDemo:
+  name: Demos / Presentations
+pitch:
+  name: Elevator Pitch
+posters:
+  name: Poster Presentations
+ip1:
+  name: Individual Project 1
+  type: deadline
+  page: /assignments/ip1
+ip2:
+  name: Individual Project 2 
+  type: deadline
+  page: /assignments/ip2
+ip3:
+  name: Individual Project 3
+  type: deadline
+  page: /assignments/ip3
+tp0:
+  name: Project Overview
+  type: announce
+  page: /assignments/project-overview
+tp1:
+  name: Project Formation
+  type: deadline
+tp2:
+  name: Preliminary Project Plan
+  type: deadline
+  page: /assignments/project-plan
+tp3:
+  name: Revised Project Plan
+  type: deadline
+  page: /assignments/revised-project-plan
+tp4:
+  name: Project Final Deliverable
+  type: deadline
+  page: /assignments/project-deliverable
+tp5:
+  name: Individual Reflection
+  type: deadline
+  page: 
+memorialsday:
+  name: Memorial Day (No class)
+  type: holiday
+veteransday:
+  name: Veteran's Day (No class)
+  type: holiday
+thanksgiving:
+  name: Thanksgiving/ Fall Break (No class)
+  type: holiday
+indigenous:
+  name: Indigenous Peoples Day (No class)
+  type: holiday
+mlkday:
+  name: MLK Day (No class)
+  type: holiday
+presidentsday:
+  name: President's Day (No class)
+  type: holiday
+springbreak:
+  name: Spring Break (No class)
+  type: holiday
+patriotsday:
+  name: Patriots Day (No class)
+  type: holiday
+noClass:
+  name: No Class
+readingDay:
+  name: Reading Day / No class
+finalsWeek:
+  name: Final Exam Week / No class
