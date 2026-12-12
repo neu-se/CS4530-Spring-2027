@@ -23,11 +23,11 @@ deadlines:
     Fri:
       date: 2027/03/05 5:00pm ET
       content: tp3
-  '13':
-    Fri:
+  '14':
+    Wed:
       date: 2027/04/14 5:00pm ET
       content: tp4
-  '15':
+  '16':
     Mon:
       date: 2027/04/26 5:00pm ET
       content: tp5

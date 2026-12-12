@@ -3,10 +3,10 @@
 # Each key has a "name" attribute (rendered on the calendar), a "page" attribute (which contains a link to the lesson) and an optional "type" attribute, which is a key into the _data/config.yml "types" dictionary.
 mod1:
   name: Orientation & Requirements
-  page: /modules/1-user-stories
+  page: 
 mod2:
   name: From Requirements to Tests
-  page: /modules/2-requirements-to-tests
+  page: 
 mod2a:
   name: Requirements Analysis
   page: 
@@ -15,57 +15,57 @@ mod2b:
   page: 
 mod3:
   name: Test Adequacy
-  page: /modules/3-test-adequacy
+  page: 
 mod4:
   name: Design Patterns for Web Applications
-  page: /modules/4-web-apps
+  page: 
 mod5:
   name: React Part 1 (Introduction)
-  page: /modules/5-react
+  page: 
 mod6:
   name: React Part 2 (Hooks)
-  page: /modules/6-patterns-of-react
+  page: 
 mod7:
   name: Software Processes & Agile
-  page: /modules/7-software-process
+  page: 
 mod8:
   name: Concurrency Patterns
-  page: /modules/8-concurrency-patterns-in-typescript
+  page: 
 mod9:
   name: Writing Maintainable Code
-  page: /modules/9-code-level-design
+  page: 
 mod10:
   name: Tests with Larger Scope
-  page: /modules/10-larger-tests
+  page: 
 mod11:
   name: Interaction & Application Level Patterns
-  page: /modules/11-patterns
+  page: 
 mod11a:
   name: Interaction Level Patterns
-  page: /modules/11-patterns
+  page: 
 mod11b:
   name: Application Level Patterns
-  page: /modules/11-patterns
+  page: 
 mod12:
   name: Continuous Development
-  page: /modules/12-continuous-development
+  page: 
 mod13:
   name: Security
-  page: /modules/13-security
+  page: 
 mod14:
   name: Principles for Cloud Deployment
-  page: /modules/14-cloud-infrastructure
+  page: 
 mod15:
   name: Ethics and Equity in SE
-  page: /modules/15-ethics
+  page: 
 ai:
   name: Responsible AI  
-  page: /modules/16a-ai
+  page: 
 advanced:
   name: Advanced Topics in SE
 opensource:
   name: Open Source
-  page: /modules/16-open-source
+  page: 
 dependency:
   name: Dependency Management
   page: 
@@ -102,34 +102,34 @@ posters:
 ip1:
   name: Individual Project 1
   type: deadline
-  page: /assignments/ip1
+  page: 
 ip2:
   name: Individual Project 2 
   type: deadline
-  page: /assignments/ip2
+  page: 
 ip3:
   name: Individual Project 3
   type: deadline
-  page: /assignments/ip3
+  page: 
 tp0:
   name: Project Overview
   type: announce
-  page: /assignments/project-overview
+  page: 
 tp1:
   name: Project Formation
   type: deadline
 tp2:
   name: Preliminary Project Plan
   type: deadline
-  page: /assignments/project-plan
+  page: 
 tp3:
   name: Revised Project Plan
   type: deadline
-  page: /assignments/revised-project-plan
+  page: 
 tp4:
   name: Project Final Deliverable
   type: deadline
-  page: /assignments/project-deliverable
+  page: 
 tp5:
   name: Individual Reflection
   type: deadline
