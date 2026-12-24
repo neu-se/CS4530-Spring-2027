@@ -5,19 +5,13 @@ mod1:
   name: Orientation & Requirements
   page: 
 mod2:
-  name: From Requirements to Tests
-  page: 
-mod2a:
-  name: Requirements Analysis
-  page: 
-mod2b:
-  name: Test-Driven Development
+  name: Design Patterns for Web Applications
   page: 
 mod3:
   name: Test Adequacy
   page: 
 mod4:
-  name: Design Patterns for Web Applications
+  name: From Requirements to Tests
   page: 
 mod5:
   name: React Part 1 (Introduction)
