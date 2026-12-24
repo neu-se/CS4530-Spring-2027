@@ -108,7 +108,7 @@ ip3:
 tp0:
   name: Project Overview
   type: announce
-  page: 
+  page: /assignments/project-overview
 tp1:
   name: Project Formation
   type: deadline
