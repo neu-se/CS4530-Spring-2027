@@ -9,7 +9,7 @@ nav_order: 4
 # Project Overview
 The individual and team project for this class are designed to mirror the experiences of a software engineer joining a new development team:
 you will be "onboarded" to our codebase, make several individual contributions, and then form a team to propose, develop and implement new features.
-The codebase that we'll be developing on is a GameNight project. You will get an opportunity to work with the starter code which provides basic skeleton for the app and then additional features will be proposed and implemented by you!
+The codebase that we'll be developing on is a GameNite project. You will get an opportunity to work with the starter code which provides basic skeleton for the app and then additional features will be proposed and implemented by you!
 All implementation will take place in the TypeScript programming language, using React for the user interface.
 
 ### Overview of Project Deliverables
@@ -30,7 +30,7 @@ Your overall project grade (which will account for 40% of your final grade in th
   * This includes the Preliminary Project Plan and the Revised Project Plan.
 * Process (20%)
   * This includes: use of a structured development process, including regular git commits, pull requests, code reviews, timely completion of progress reports and individual/team surveys, and weekly meetings with TA Mentor.
-  * This also includes appropriate division of labor within the project (i.e., roughly equal). For full credit, each member of the team must have at least 2 commits during the each sprint (even when using pair programming) after the revised plan is submitted.
+  * This also includes appropriate division of labor within the project (i.e., roughly equal). For full credit, each member of the team must have at least 2 commits during each sprint (even when using pair programming) after the revised plan is submitted.
 * Product (40%)
   * 20% Successful delivery of your Minimum Viable Product as defined in your project plan
   * 10% Desirable delivered features
@@ -45,7 +45,7 @@ We will evaluate each individual's contribution on the basis of a variety of fac
 We will make regular efforts to collect and distribute this feedback throughout the project — our ultimate goal is for all students to participate and receive full marks.
 
 ### Team Formation
-All projects will be completed in a team of 4 students. All students in each team MUST be in the **same section** of the class.
+All projects will be completed in a team of 3 or 4 students. All students in each team MUST be in the **same section** of the class.
 The very first deliverable for the project will be a self assessment and team preference survey: you will be able to indicate
 your preferences for teammates. The instructors will assign students to the teams based on a number of factors including your responses to the survey and diversity of skills for the teammates.
 
@@ -53,7 +53,7 @@ your preferences for teammates. The instructors will assign students to the team
 ### Team Meetings with TA Mentor
 Each team will be assigned a TA to act as a mentor, who will work closely with you for the entire project and also will serve as your point of contact for project questions and grading. 
 
-During Week 5, you will arrange a "Kickoff Meeting" with your TA mentor, where you will meet your TA mentor and have the opportunity to share any early ideas that you might want feedback on before submitting the your preliminary project plan.
+During Week 5, you will arrange a "Kickoff Meeting" with your TA mentor, where you will meet your TA mentor and have the opportunity to share any early ideas that you might want feedback on before submitting your preliminary project plan.
 
 Once project begins in full force, you will have weekly meetings with your TA mentor (scheduled at your team's and the TA's convenience) in order to help ensure that you are making progress on the project, and to help address problems that you encounter (be they technical or non-technical problems). Weekly meetings will often include review of your pull requests, github commits, code reviews and demos from each group.
 
@@ -89,7 +89,7 @@ The project plan will include:
 Your team will self-organize, as agile teams do, and will use the work breakdown and schedule as the basis for weekly check-ins with your team's TA.
 
 ### Software Development Process
-Each team is expected to use of a structured development process, including use of pull requests and code reviews for their regular github commits. You will also need to ensure appropriate division of labor within the project (i.e., roughly equal). Teams will also be expected to complete regular progress reports (or sprint retrospectives), and provide honest feedback as part of individual/team surveys. Peer evaluations will be used (for Week 6, 8-13). 
+Each team is expected to use a structured development process, including use of pull requests and code reviews for their regular github commits. You will also need to ensure appropriate division of labor within the project (i.e., roughly equal). Teams will also be expected to complete regular progress reports (or sprint retrospectives), and provide honest feedback as part of individual/team surveys. Peer evaluations will be used (for Week 6, 8-13). 
 Please note that one of the most important factors in successfully completing a team project is having open, honest and effective communication between all team members as well as stakeholders. 
 
 ### Project Implementation and Documentation
