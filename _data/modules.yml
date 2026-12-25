@@ -1,26 +1,29 @@
 # Format of this document:
 # Each top-level key is an item that is referneced by any section schedule's "content" array
 # Each key has a "name" attribute (rendered on the calendar), a "page" attribute (which contains a link to the lesson) and an optional "type" attribute, which is a key into the _data/config.yml "types" dictionary.
+mod0:
+  name: Orientation
+  page: 
 mod1:
-  name: Orientation & Requirements
+  name: Requirements & User Stories
   page: 
 mod2:
-  name: Design Patterns for Web Applications
+  name: Architecture 1
   page: 
 mod3:
-  name: Test Adequacy
+  name: Testing 1
   page: 
 mod4:
-  name: From Requirements to Tests
+  name: Responsible AI
   page: 
 mod5:
-  name: React Part 1 (Introduction)
+  name: React 1
   page: 
 mod6:
-  name: React Part 2 (Hooks)
+  name: React 2
   page: 
 mod7:
-  name: Software Processes & Agile
+  name: Teams & Development
   page: 
 mod8:
   name: Concurrency Patterns
@@ -29,10 +32,10 @@ mod9:
   name: Writing Maintainable Code
   page: 
 mod10:
-  name: Tests with Larger Scope
+  name: Testing 2
   page: 
 mod11:
-  name: Interaction & Application Level Patterns
+  name: Architecture 2
   page: 
 mod11a:
   name: Interaction Level Patterns
@@ -47,10 +50,10 @@ mod13:
   name: Security
   page: 
 mod14:
-  name: Principles for Cloud Deployment
+  name: Cloud Services
   page: 
 mod15:
-  name: Ethics and Equity in SE
+  name: Ethics
   page: 
 ai:
   name: Responsible AI  
