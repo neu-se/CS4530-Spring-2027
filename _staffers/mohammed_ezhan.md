@@ -2,5 +2,5 @@
 name: Mohammed Ezhan
 role: Teaching Assistant
 email: ezhan.m@northeastern.edu
-photo: 
+photo: staff/mohammed_ezhan.jpeg
 ---
