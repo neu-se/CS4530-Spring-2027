@@ -1,7 +1,7 @@
 ---
 title: Welcome to CS4530 - Spring 2027 
 week: 1
-date: 2026-01-06
+date: 2027-01-06
 ---
 
 On behalf of the entire [instructional team](https://neu-se.github.io/CS4530-Spring-2027/staff) (2 instructors and 20 TAs), welcome to the Spring 2027 edition of CS 4530! [This website](https://neu-se.github.io/CS4530-Spring-2027/) will contain all of the lectures, assignments, activities and tutorials for the class. Our [Canvas site](https://northeastern.instructure.com/courses/280837) contains your gradebook as well as single-sign-on links to Piazza (for questions and discussion), Pawtograder (for submitting assignments) and replicates much of the material from the class website.
