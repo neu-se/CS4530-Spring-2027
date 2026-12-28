@@ -6,7 +6,7 @@ mod1:
   page: 
 mod2:
   name: Design Patterns for Web Applications
-  page: 
+  page: /modules/2-web-apps
 mod3:
   name: Test Adequacy
   page: 
