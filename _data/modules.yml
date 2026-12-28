@@ -14,13 +14,13 @@ mod3:
   name: Testing 1
   page: 
 mod4:
-  name: Responsible AI
+  name: AI and SDD
   page: 
 mod5:
-  name: React 1
+  name: React - Basic
   page: 
 mod6:
-  name: React 2
+  name: React - Advanced
   page: 
 mod7:
   name: Teams & Development
