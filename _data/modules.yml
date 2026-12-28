@@ -9,7 +9,7 @@ mod2:
   page: 
 mod3:
   name: Test Adequacy
-  page: 
+  page: /modules/3-test-adequacy
 mod4:
   name: From Requirements to Tests
   page: 
