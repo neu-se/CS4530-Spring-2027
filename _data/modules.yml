@@ -68,8 +68,10 @@ dependency:
   page: 
 midtermReview:
   name: Midterm Review
+  type: important  
 midtermExam:
   name: Midterm Exam
+  type: important
 midtermRetro:
   name: Midterm Retrospective
 WOPDiscussPlan:
