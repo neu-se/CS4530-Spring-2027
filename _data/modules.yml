@@ -5,8 +5,8 @@ mod0:
   name: Orientation
   page: 
 mod1:
-  name: Requirements & User Stories
-  page: 
+  name: Orientation & Requirements
+  page: /modules/1-user-stories
 mod2:
   name: Architecture 1
   page: 
