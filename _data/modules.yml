@@ -12,7 +12,7 @@ mod2:
   page: 
 mod3:
   name: Testing 1
-  page: 
+  page: /modules/3-test-adequacy
 mod4:
   name: AI and SDD
   page: 
